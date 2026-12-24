@@ -11,3 +11,67 @@ Obsidian CLI (Community) -  Interact with Obsidian in the terminal!
 ```sh
 x install notesmd-cli
 ```
+
+## 代码洞察
+
+合计: **276,062** 行代码（覆盖前 5 种语言、共 **742** 个文件）。
+
+| 语言 | 代码 | 注释 | 空行 | 文件数 |
+|------|-----:|-----:|-----:|------:|
+| Go | 265,356 | 31,673 | 30,419 | 691 |
+| AssemblyGAS | 6,485 | 327 | 1,709 | 37 |
+| Json | 2,529 | 0 | 0 | 3 |
+| Sh | 1,285 | 140 | 70 | 6 |
+| Makefile | 158 | 3 | 48 | 5 |
+
+## 源代码
+
+- **上游仓库**: <https://github.com/Yakitrak/notesmd-cli>
+- **许可证**: MIT
+
+## 发布
+
+- **最新版本**: `v0.3.9` (2026-11-25)
+- **最近提交**: 2026-11-25
+- **Release 含资产**: 6 个
+
+## 流行度
+
+- **Star**: 1,620 · **Fork**: 82 · **开放 issue**: 61 · **贡献者**: 18
+
+## 累计统计
+
+- **发布数**: 24 · **已合并 PR**: 63 · **开放 PR**: 8 · **已关闭 issue**: 61 · **开放 issue**: 0 · **提交数**: 100
+
+## 最近活动
+
+| 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 30d | 2026-11-24 | 1 | 1 | 8 | 1 | 0 | 0 |
+| last60d | 2026-10-25 | 1 | 4 | 8 | 1 | 0 | 9 |
+| 90d | 2026-09-25 | 2 | 8 | 8 | 3 | 0 | 14 |
+| last180d | 2026-06-27 | 3 | 13 | 8 | 4 | 0 | 19 |
+| 360d | 2025-12-29 | 13 | 43 | 8 | 27 | 0 | 63 |
+| last720d | 2025-01-03 | 15 | 50 | 8 | 36 | 0 | 71 |
+
+## Release 资产
+
+| 资产 | 大小 | 目标平台 |
+|------|-----:|----------|
+| [checksums.txt](https://github.com/Yakitrak/notesmd-cli/releases/download/v0.3.9/checksums.txt) | 518 B | `other` |
+| [notesmd-cli_0.3.9_darwin_all.tar.gz](https://github.com/Yakitrak/notesmd-cli/releases/download/v0.3.9/notesmd-cli_0.3.9_darwin_all.tar.gz) | 3.7 MiB | `native/darwin/x64` |
+| [notesmd-cli_0.3.9_linux_amd64.tar.gz](https://github.com/Yakitrak/notesmd-cli/releases/download/v0.3.9/notesmd-cli_0.3.9_linux_amd64.tar.gz) | 1.9 MiB | `native/linux/x64` |
+| [notesmd-cli_0.3.9_linux_arm64.tar.gz](https://github.com/Yakitrak/notesmd-cli/releases/download/v0.3.9/notesmd-cli_0.3.9_linux_arm64.tar.gz) | 1.7 MiB | `native/linux/arm64` |
+| [notesmd-cli_0.3.9_windows_amd64.tar.gz](https://github.com/Yakitrak/notesmd-cli/releases/download/v0.3.9/notesmd-cli_0.3.9_windows_amd64.tar.gz) | 1.9 MiB | `native/win/x64` |
+| [notesmd-cli_0.3.9_windows_arm64.tar.gz](https://github.com/Yakitrak/notesmd-cli/releases/download/v0.3.9/notesmd-cli_0.3.9_windows_arm64.tar.gz) | 1.7 MiB | `native/win/arm64` |
+
+## 改进这些数据
+
+notesmd-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `notesmd-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
+
+- **提交 issue**: <https://github.com/x-cmd/install/issues/new>
+- **编辑包条目**: <https://github.com/x-cmd/install/edit/main/notesmd-cli.yml>（或索引实际使用的路径）
+
+本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
+
+_数据快照: `data/card/261224.yml` · 2026-12-24T17:35:31Z._

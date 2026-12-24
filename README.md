@@ -11,3 +11,67 @@ Obsidian CLI (Community) -  Interact with Obsidian in the terminal!
 ```sh
 x install notesmd-cli
 ```
+
+## Code insight
+
+Total: **276,062** lines of code across **742** files in the top 5 languages.
+
+| Language | Code | Comments | Blanks | Files |
+|----------|-----:|---------:|-------:|------:|
+| Go | 265,356 | 31,673 | 30,419 | 691 |
+| AssemblyGAS | 6,485 | 327 | 1,709 | 37 |
+| Json | 2,529 | 0 | 0 | 3 |
+| Sh | 1,285 | 140 | 70 | 6 |
+| Makefile | 158 | 3 | 48 | 5 |
+
+## Source
+
+- **Upstream**: <https://github.com/Yakitrak/notesmd-cli>
+- **License**: MIT
+
+## Release
+
+- **Latest**: `v0.3.9` (2026-11-25)
+- **Last commit**: 2026-11-25
+- **Assets in release**: 6
+
+## Popularity
+
+- **Stars**: 1,620 · **Forks**: 82 · **Open issues**: 61 · **Contributors**: 18
+
+## Totals (cumulative)
+
+- **Releases**: 24 · **Merged PRs**: 63 · **Open PRs**: 8 · **Closed issues**: 61 · **Open issues**: 0 · **Commits**: 100
+
+## Recent activity
+
+| Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 30d | 2026-11-24 | 1 | 1 | 8 | 1 | 0 | 0 |
+| last60d | 2026-10-25 | 1 | 4 | 8 | 1 | 0 | 9 |
+| 90d | 2026-09-25 | 2 | 8 | 8 | 3 | 0 | 14 |
+| last180d | 2026-06-27 | 3 | 13 | 8 | 4 | 0 | 19 |
+| 360d | 2025-12-29 | 13 | 43 | 8 | 27 | 0 | 63 |
+| last720d | 2025-01-03 | 15 | 50 | 8 | 36 | 0 | 71 |
+
+## Release assets
+
+| Asset | Size | Target |
+|-------|-----:|--------|
+| [checksums.txt](https://github.com/Yakitrak/notesmd-cli/releases/download/v0.3.9/checksums.txt) | 518 B | `other` |
+| [notesmd-cli_0.3.9_darwin_all.tar.gz](https://github.com/Yakitrak/notesmd-cli/releases/download/v0.3.9/notesmd-cli_0.3.9_darwin_all.tar.gz) | 3.7 MiB | `native/darwin/x64` |
+| [notesmd-cli_0.3.9_linux_amd64.tar.gz](https://github.com/Yakitrak/notesmd-cli/releases/download/v0.3.9/notesmd-cli_0.3.9_linux_amd64.tar.gz) | 1.9 MiB | `native/linux/x64` |
+| [notesmd-cli_0.3.9_linux_arm64.tar.gz](https://github.com/Yakitrak/notesmd-cli/releases/download/v0.3.9/notesmd-cli_0.3.9_linux_arm64.tar.gz) | 1.7 MiB | `native/linux/arm64` |
+| [notesmd-cli_0.3.9_windows_amd64.tar.gz](https://github.com/Yakitrak/notesmd-cli/releases/download/v0.3.9/notesmd-cli_0.3.9_windows_amd64.tar.gz) | 1.9 MiB | `native/win/x64` |
+| [notesmd-cli_0.3.9_windows_arm64.tar.gz](https://github.com/Yakitrak/notesmd-cli/releases/download/v0.3.9/notesmd-cli_0.3.9_windows_arm64.tar.gz) | 1.7 MiB | `native/win/arm64` |
+
+## Improve this data
+
+Install metadata for notesmd-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `notesmd-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
+
+- **Open an issue**: <https://github.com/x-cmd/install/issues/new>
+- **Edit the package entry**: <https://github.com/x-cmd/install/edit/main/notesmd-cli.yml> (or whichever path the index uses)
+
+The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
+
+_Snapshot: `data/card/261224.yml` · 2026-12-24T17:35:30Z._
