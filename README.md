@@ -47,12 +47,12 @@ Total: **276,062** lines of code across **742** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 6 | 1 | 0 | 0 |
-| last60d | 2026-10-30 | 1 | 4 | 8 | 1 | 0 | 0 |
-| 90d | 2026-09-30 | 2 | 8 | 8 | 3 | 0 | 0 |
-| last180d | 2026-07-02 | 3 | 13 | 8 | 4 | 0 | 0 |
-| 360d | 2026-01-03 | 13 | 43 | 8 | 27 | 0 | 0 |
-| last720d | 2025-01-08 | 15 | 50 | 8 | 36 | 0 | 71 |
+| 30d | 2026-11-30 | 0 | 0 | 2 | 1 | 0 | 0 |
+| last60d | 2026-10-31 | 1 | 4 | 8 | 1 | 0 | 9 |
+| 90d | 2026-10-01 | 2 | 8 | 8 | 3 | 0 | 13 |
+| last180d | 2026-07-03 | 3 | 13 | 8 | 4 | 0 | 19 |
+| 360d | 2026-01-04 | 13 | 43 | 8 | 27 | 0 | 63 |
+| last720d | 2025-01-09 | 15 | 50 | 8 | 36 | 0 | 71 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for notesmd-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:07:19Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:20:07Z._
