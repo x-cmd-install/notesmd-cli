@@ -37,7 +37,7 @@ Total: **276,062** lines of code across **742** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,621 · **Forks**: 81 · **Open issues**: 61 · **Contributors**: 18
+- **Stars**: 1,622 · **Forks**: 81 · **Open issues**: 61 · **Contributors**: 18
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **276,062** lines of code across **742** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 2 | 1 | 0 | 0 |
-| last60d | 2026-11-02 | 1 | 4 | 8 | 1 | 0 | 9 |
-| 90d | 2026-10-03 | 2 | 8 | 8 | 2 | 0 | 13 |
-| last180d | 2026-07-05 | 3 | 13 | 8 | 4 | 0 | 19 |
-| 360d | 2026-01-06 | 13 | 43 | 8 | 27 | 0 | 63 |
-| last720d | 2025-01-11 | 15 | 50 | 8 | 36 | 0 | 71 |
+| 30d | 2026-12-03 | 0 | 0 | 1 | 1 | 0 | 0 |
+| last60d | 2026-11-03 | 1 | 4 | 8 | 1 | 0 | 9 |
+| 90d | 2026-10-04 | 2 | 8 | 8 | 2 | 0 | 13 |
+| last180d | 2026-07-06 | 3 | 13 | 8 | 4 | 0 | 19 |
+| 360d | 2026-01-07 | 13 | 43 | 8 | 27 | 0 | 63 |
+| last720d | 2025-01-12 | 15 | 50 | 8 | 35 | 0 | 71 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for notesmd-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:48:51Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:26:24Z._
